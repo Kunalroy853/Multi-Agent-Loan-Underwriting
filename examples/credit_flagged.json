@@ -1,0 +1,8 @@
+{
+  "applicant_id": "DEMO-RED-FLAG",
+  "monthly_net_income": 90000,
+  "existing_monthly_emis": 0,
+  "requested_amount": 500000,
+  "annual_interest_rate": 10.5,
+  "tenure_months": 60
+}
