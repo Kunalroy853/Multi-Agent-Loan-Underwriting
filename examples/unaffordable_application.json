@@ -1,0 +1,8 @@
+{
+  "applicant_id": "DEMO-002",
+  "monthly_net_income": 30000,
+  "existing_monthly_emis": 9000,
+  "requested_amount": 1500000,
+  "annual_interest_rate": 12,
+  "tenure_months": 48
+}
