@@ -1,0 +1,9 @@
+{
+  "applicant_id": "DEMO-001",
+  "applicant_name": "Asha Sharma",
+  "monthly_net_income": 65000,
+  "existing_monthly_emis": 5000,
+  "requested_amount": 1200000,
+  "annual_interest_rate": 10.5,
+  "tenure_months": 60
+}
